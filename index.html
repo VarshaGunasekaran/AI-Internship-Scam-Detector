@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Internship Scam Detection System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Welcome Screen -->
+<div id="intro">
+    <h1 class="logo">AI Internship Scam Detection System</h1>
+    <p>Internship Fraud Analyzer</p>
+</div>
+
+<!-- Main Website -->
+<div id="mainContent">
+
+<div class="container">
+
+<h1>🛡️ AI Internship Scam Detection System</h1>
+
+<p class="subtitle">
+Analyze internship offers or website links and identify whether they appear Genuine, Suspicious or Fraudulent.
+</p>
+
+<textarea id="offer" placeholder="Paste internship offer or website link here..."></textarea>
+
+<button onclick="analyzeOffer()">🔍 Analyze Offer</button>
+
+<div id="result">
+<h3>Analysis Result</h3>
+<p>Your result will appear here.</p>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+<script>
+
+document.getElementById("mainContent").style.display="none";
+
+setTimeout(function(){
+
+document.getElementById("intro").style.opacity="0";
+
+setTimeout(function(){
+
+document.getElementById("intro").style.display="none";
+document.getElementById("mainContent").style.display="block";
+
+},700);
+
+},3000);
+
+</script>
+
+</body>
+</html>
